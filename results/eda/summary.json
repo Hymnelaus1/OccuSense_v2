@@ -1,0 +1,18 @@
+{
+ "rows": 10129,
+ "sensor_features": 16,
+ "missing": 0,
+ "duplicate_rows": 0,
+ "repeated_sensor_rows": 1301,
+ "segments": 8,
+ "median_interval_s": 31.0,
+ "class_counts": {
+  "0": 8228,
+  "1": 459,
+  "2": 748,
+  "3": 694
+ },
+ "outlier_rows_pct": 42.9,
+ "outlier_pct_of_occupied": 100.0,
+ "outlier_pct_of_empty": 29.7
+}

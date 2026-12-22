@@ -1,0 +1,5 @@
+model,split,macro_f1
+Logistic Regression,day folds,0.7633784194267065
+Logistic Regression,random 5-fold,0.9825609435552576
+Random Forest,day folds,0.7952459391490219
+Random Forest,random 5-fold,0.9922655771480282

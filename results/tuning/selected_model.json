@@ -1,0 +1,5 @@
+{
+ "model": "Random Forest",
+ "setting": "default",
+ "macro_f1": 0.9024816588320959
+}

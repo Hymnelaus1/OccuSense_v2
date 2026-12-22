@@ -1,0 +1,218 @@
+{
+ "Logistic Regression": {
+  "per_outer_fold": [
+   {
+    "test_fold": 0,
+    "params": {
+     "logisticregression__C": 0.01
+    },
+    "inner_macro_f1": 0.4881
+   },
+   {
+    "test_fold": 1,
+    "params": {
+     "logisticregression__C": 1
+    },
+    "inner_macro_f1": 0.4872
+   },
+   {
+    "test_fold": 2,
+    "params": {
+     "logisticregression__C": 0.1
+    },
+    "inner_macro_f1": 0.9361
+   }
+  ],
+  "search_seconds": 11.1,
+  "grid_size": 6
+ },
+ "Gaussian NB": {
+  "per_outer_fold": [
+   {
+    "test_fold": 0,
+    "params": {
+     "gaussiannb__var_smoothing": 1
+    },
+    "inner_macro_f1": 0.504
+   },
+   {
+    "test_fold": 1,
+    "params": {
+     "gaussiannb__var_smoothing": 1
+    },
+    "inner_macro_f1": 0.4817
+   },
+   {
+    "test_fold": 2,
+    "params": {
+     "gaussiannb__var_smoothing": 1e-09
+    },
+    "inner_macro_f1": 0.8984
+   }
+  ],
+  "search_seconds": 0.6,
+  "grid_size": 5
+ },
+ "KNN": {
+  "per_outer_fold": [
+   {
+    "test_fold": 0,
+    "params": {
+     "kneighborsclassifier__n_neighbors": 41,
+     "kneighborsclassifier__p": 1,
+     "kneighborsclassifier__weights": "uniform"
+    },
+    "inner_macro_f1": 0.4789
+   },
+   {
+    "test_fold": 1,
+    "params": {
+     "kneighborsclassifier__n_neighbors": 41,
+     "kneighborsclassifier__p": 1,
+     "kneighborsclassifier__weights": "distance"
+    },
+    "inner_macro_f1": 0.4534
+   },
+   {
+    "test_fold": 2,
+    "params": {
+     "kneighborsclassifier__n_neighbors": 5,
+     "kneighborsclassifier__p": 1,
+     "kneighborsclassifier__weights": "uniform"
+    },
+    "inner_macro_f1": 0.9664
+   }
+  ],
+  "search_seconds": 6.2,
+  "grid_size": 20
+ },
+ "Decision Tree": {
+  "per_outer_fold": [
+   {
+    "test_fold": 0,
+    "params": {
+     "max_depth": 5,
+     "min_samples_leaf": 1
+    },
+    "inner_macro_f1": 0.4913
+   },
+   {
+    "test_fold": 1,
+    "params": {
+     "max_depth": 3,
+     "min_samples_leaf": 1
+    },
+    "inner_macro_f1": 0.5121
+   },
+   {
+    "test_fold": 2,
+    "params": {
+     "max_depth": 5,
+     "min_samples_leaf": 20
+    },
+    "inner_macro_f1": 0.894
+   }
+  ],
+  "search_seconds": 0.9,
+  "grid_size": 15
+ },
+ "SVM (RBF)": {
+  "per_outer_fold": [
+   {
+    "test_fold": 0,
+    "params": {
+     "svc__C": 0.1,
+     "svc__gamma": 0.001
+    },
+    "inner_macro_f1": 0.5091
+   },
+   {
+    "test_fold": 1,
+    "params": {
+     "svc__C": 10,
+     "svc__gamma": 0.1
+    },
+    "inner_macro_f1": 0.4845
+   },
+   {
+    "test_fold": 2,
+    "params": {
+     "svc__C": 10,
+     "svc__gamma": 0.001
+    },
+    "inner_macro_f1": 0.9665
+   }
+  ],
+  "search_seconds": 10.0,
+  "grid_size": 16
+ },
+ "Random Forest": {
+  "per_outer_fold": [
+   {
+    "test_fold": 0,
+    "params": {
+     "max_depth": null,
+     "max_features": 0.6,
+     "min_samples_leaf": 2
+    },
+    "inner_macro_f1": 0.5009
+   },
+   {
+    "test_fold": 1,
+    "params": {
+     "max_depth": null,
+     "max_features": 0.6,
+     "min_samples_leaf": 2
+    },
+    "inner_macro_f1": 0.5239
+   },
+   {
+    "test_fold": 2,
+    "params": {
+     "max_depth": null,
+     "max_features": 0.6,
+     "min_samples_leaf": 10
+    },
+    "inner_macro_f1": 0.9857
+   }
+  ],
+  "search_seconds": 120.2,
+  "grid_size": 27
+ },
+ "XGBoost": {
+  "per_outer_fold": [
+   {
+    "test_fold": 0,
+    "params": {
+     "colsample_bytree": 0.8,
+     "learning_rate": 0.1,
+     "max_depth": 6,
+     "n_estimators": 300
+    },
+    "inner_macro_f1": 0.4472
+   },
+   {
+    "test_fold": 1,
+    "params": {
+     "colsample_bytree": 0.8,
+     "learning_rate": 0.03,
+     "max_depth": 6,
+     "n_estimators": 100
+    },
+    "inner_macro_f1": 0.4297
+   },
+   {
+    "test_fold": 2,
+    "params": {
+     "colsample_bytree": 0.8,
+     "learning_rate": 0.1,
+     "max_depth": 4,
+     "n_estimators": 100
+    },
+    "inner_macro_f1": 0.974
+   }
+  ],
+  "search_seconds": 61.1,
+  "grid_size": 24
+ }
+}
