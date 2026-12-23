@@ -1,0 +1,237 @@
+{
+ "shape": [
+  10129,
+  20
+ ],
+ "n_sensor_features": 16,
+ "missing": 0,
+ "dup_rows": 0,
+ "dup_sensor_rows": 1301,
+ "class_counts": {
+  "0": 8228,
+  "1": 459,
+  "2": 748,
+  "3": 694
+ },
+ "class_pct": {
+  "0": 81.2,
+  "1": 4.5,
+  "2": 7.4,
+  "3": 6.9
+ },
+ "per_day": {
+  "2017/12/22": {
+   "0": 637,
+   "1": 205,
+   "2": 257,
+   "3": 363
+  },
+  "2017/12/23": {
+   "0": 1997,
+   "1": 254,
+   "2": 398,
+   "3": 130
+  },
+  "2017/12/24": {
+   "0": 1064,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "2017/12/25": {
+   "0": 1716,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "2017/12/26": {
+   "0": 1063,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "2018/01/10": {
+   "0": 703,
+   "1": 0,
+   "2": 93,
+   "3": 201
+  },
+  "2018/01/11": {
+   "0": 1048,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  }
+ },
+ "dt_median": 31.0,
+ "n_gaps_gt_2min": 7,
+ "max_gap_days": 15.3,
+ "time_range": [
+  "2017-12-22 10:49:41",
+  "2018-01-11 09:00:09"
+ ],
+ "iqr_outlier_share": {
+  "S1_Temp": 1.6,
+  "S2_Temp": 9.4,
+  "S3_Temp": 0.0,
+  "S4_Temp": 0.0,
+  "S1_Light": 16.9,
+  "S2_Light": 10.0,
+  "S3_Light": 9.4,
+  "S4_Light": 5.4,
+  "S1_Sound": 17.5,
+  "S2_Sound": 16.8,
+  "S3_Sound": 16.5,
+  "S4_Sound": 7.1,
+  "S5_CO2": 16.4,
+  "S5_CO2_Slope": 39.8,
+  "S6_PIR": 9.0,
+  "S7_PIR": 8.0
+ },
+ "iqr_outliers_occupied_share": 43.8,
+ "mean_by_class": {
+  "0": {
+   "Temp": 25.324,
+   "Light": 7.086,
+   "Sound": 0.068,
+   "CO2": 404.446,
+   "PIR_any": 0.003
+  },
+  "1": {
+   "Temp": 25.74,
+   "Light": 60.862,
+   "Sound": 0.202,
+   "CO2": 470.719,
+   "PIR_any": 0.353
+  },
+  "2": {
+   "Temp": 25.997,
+   "Light": 109.934,
+   "Sound": 0.514,
+   "CO2": 713.168,
+   "PIR_any": 0.639
+  },
+  "3": {
+   "Temp": 26.2,
+   "Light": 118.225,
+   "Sound": 0.511,
+   "CO2": 851.239,
+   "PIR_any": 0.769
+  }
+ },
+ "corr_with_target": {
+  "S1_Light": 0.72,
+  "S2_Light": 0.71,
+  "S2_Sound": 0.67,
+  "S3_Light": 0.66,
+  "S3_Sound": 0.65,
+  "S6_PIR": 0.65,
+  "S1_Sound": 0.64,
+  "S7_PIR": 0.64,
+  "S1_Temp": 0.59,
+  "S5_CO2": 0.58,
+  "S3_Temp": 0.56,
+  "S2_Temp": 0.55,
+  "S5_CO2_Slope": 0.54,
+  "S4_Temp": 0.53,
+  "S4_Light": 0.5,
+  "S4_Sound": 0.36
+ },
+ "n_new_features": 21,
+ "new_features": [
+  "temp_mean",
+  "temp_range",
+  "light_mean",
+  "light_max",
+  "light_std",
+  "lights_on",
+  "sound_mean",
+  "sound_max",
+  "pir_any",
+  "sound_mean_roll5",
+  "pir_roll5",
+  "sound_mean_roll10",
+  "pir_roll10",
+  "light_mean_roll5",
+  "co2_diff1",
+  "co2_diff10",
+  "temp_diff10",
+  "light_lag1",
+  "sound_lag1",
+  "hour_sin",
+  "hour_cos"
+ ],
+ "n_segments": 8,
+ "fold_sizes": [
+  3574,
+  4495,
+  2060
+ ],
+ "fold_test_classes": [
+  {
+   "0": 2749,
+   "1": 205,
+   "2": 257,
+   "3": 363
+  },
+  {
+   "0": 3713,
+   "1": 254,
+   "2": 398,
+   "3": 130
+  },
+  {
+   "0": 1766,
+   "2": 93,
+   "3": 201
+  }
+ ],
+ "jan10_3p_pred_empty": 184,
+ "pca_var": [
+  0.523,
+  0.126
+ ],
+ "best": {
+  "model": "Random Forest",
+  "features": "raw+eng",
+  "macro_f1": 0.9024816588320959
+ },
+ "best_cm": [
+  [
+   8184,
+   4,
+   1,
+   39
+  ],
+  [
+   0,
+   456,
+   3,
+   0
+  ],
+  [
+   0,
+   1,
+   669,
+   78
+  ],
+  [
+   185,
+   0,
+   50,
+   459
+  ]
+ ],
+ "rf_importance_top": {
+  "lights_on": 0.108,
+  "light_std": 0.095,
+  "light_max": 0.092,
+  "light_mean": 0.087,
+  "light_lag1": 0.077,
+  "light_mean_roll5": 0.071,
+  "pir_roll10": 0.066,
+  "sound_mean_roll10": 0.06,
+  "S1_Light": 0.057,
+  "sound_mean_roll5": 0.051
+ }
+}
